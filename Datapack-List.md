@@ -11,10 +11,24 @@
 
 ## 📜 **Datapack List:**
 
-<details>
-<summary>Vanilla Tweaks</summary>
-<br>
-Website Link: 
-</details>
+_(click on the Datapack name to see the links)_
 
-* Terralith ⛰️
+<details>
+<summary>
+Vanilla Tweaks 🍦
+</summary>
+<br>
+
+-> Website Link: [https://vanillatweaks.net/](vanillatweaks)
+
+-> Includes:
+
+* Armor Statues
+
+* Mob Heads
+
+* Anti Enderman Grief
+
+* Mini Block Traders
+
+</details>
