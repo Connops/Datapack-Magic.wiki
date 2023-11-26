@@ -9,6 +9,12 @@
 
 📖 -> content, update, and event history.
 
-###📜 **Datapack List:**
+## 📜 **Datapack List:**
 
-> hey
+<details>
+<summary>Vanilla Tweaks</summary>
+<br>
+Website Link: 
+</details>
+
+* Terralith ⛰️
