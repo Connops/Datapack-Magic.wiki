@@ -2,7 +2,7 @@
 
 Here you'll find:
 
-🔗 -> links the to the original Datapacks.
+🔗 -> links and info about the Datapacks.
 
 📰 -> information about the newest update.
 
