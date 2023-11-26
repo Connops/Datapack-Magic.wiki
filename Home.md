@@ -87,3 +87,27 @@ _**Adds tons of new structures to find and explore in multiple dimensions.**_
 
 </details>
 
+<details>
+<summary>
+Combat Additions ⚔️
+</summary>
+<br>
+
+_**Adds brand new weapon types to craft and find in chests.**_
+
+-> Download & Wiki: [https://www.planetminecraft.com/data-pack/combat-additions-more-weapons-v1/](https://www.planetminecraft.com/data-pack/combat-additions-more-weapons-v1/)
+
+</details>
+
+<details>
+<summary>
+Talentium 💪
+</summary>
+<br>
+
+_**Level up specific skills to receive buffs, rewards, and new styles of play.**_
+
+-> Download & Wiki: [https://www.planetminecraft.com/data-pack/talentium/](https://www.planetminecraft.com/data-pack/talentium/)
+
+</details>
+
