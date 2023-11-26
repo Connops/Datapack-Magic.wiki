@@ -21,7 +21,7 @@ Vanilla Tweaks 🍦
 
 _**A miscellaneous compilation of high quality Datapacks.**_
 
--> Website: [https://vanillatweaks.net/](vanillatweaks)
+-> Website: [https://vanillatweaks.net/](https://vanillatweaks.net/)
 
 -> Includes:
 
@@ -43,9 +43,9 @@ Terralith ⛰️
 
 _**Completely overhauls the Overworld generation while also adding some structures.**_
 
--> Download: [https://www.stardustlabs.net/terralith](terralith)
+-> Download: [https://www.stardustlabs.net/terralith](https://www.stardustlabs.net/terralith)
 
--> Wiki: [https://stardustlabs.miraheze.org/wiki/Terralith](terralithwiki)
+-> Wiki: [https://stardustlabs.miraheze.org/wiki/Terralith](https://stardustlabs.miraheze.org/wiki/Terralith)
 
 </details>
 
@@ -57,8 +57,8 @@ Incendium 🔥
 
 _**Overhauls the generation in the Nether while also adding some structures & custom items to find.**_
 
--> Download: [https://www.stardustlabs.net/datapacks#Incendium](incendium)
+-> Download: [https://www.stardustlabs.net/incendium](https://www.stardustlabs.net/incendium)
 
--> Wiki: 
+-> Wiki: [https://stardustlabs.miraheze.org/wiki/Incendium](https://stardustlabs.miraheze.org/wiki/Incendium)
 
 </details>
