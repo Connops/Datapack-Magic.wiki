@@ -1,5 +1,5 @@
 # ![](https://github.com/Connops/CR-Datapack-Survival/blob/main/logo.png)
-🌎 Welcome to the CR-Datapack-Survival wiki! 🌎 
+## 🌎 Welcome to the Command Realm Datapack Survival wiki! 🌎 
 
 **Here you'll find:**
 
