@@ -1,5 +1,5 @@
-# 🌎 Welcome to the CR-Datapack-Survival wiki! 🌎 
-![](https://github.com/Connops/CR-Datapack-Survival/blob/main/pack.png)
+# ![](https://github.com/Connops/CR-Datapack-Survival/blob/main/logo.png)
+🌎 Welcome to the CR-Datapack-Survival wiki! 🌎 
 
 **Here you'll find:**
 
