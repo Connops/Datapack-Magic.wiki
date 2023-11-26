@@ -170,3 +170,5 @@ _**Adds helpful icons to items and text.**_
 -> Download: [https://www.curseforge.com/minecraft/texture-packs/icons](https://www.curseforge.com/minecraft/texture-packs/icons)
 
 </details>
+
+![mork](https://github.com/Connops/CR-Datapack-Survival/blob/main/pack.png)
