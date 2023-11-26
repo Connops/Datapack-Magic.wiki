@@ -62,3 +62,28 @@ _**Overhauls the generation in the Nether while also adding some structures & cu
 -> Wiki: [https://stardustlabs.miraheze.org/wiki/Incendium](https://stardustlabs.miraheze.org/wiki/Incendium)
 
 </details>
+
+<details>
+<summary>
+Nullscape 🌌
+</summary>
+<br>
+
+_**Overhauls the generation in the End. However, it's still in early development.**_
+
+-> Download: [https://www.stardustlabs.net/nullscape](https://www.stardustlabs.net/nullscape)
+
+</details>
+
+<details>
+<summary>
+Dungeons & Taverns 🏚️
+</summary>
+<br>
+
+_**Adds tons of new structures to find and explore in multiple dimensions.**_
+
+-> Download & Wiki: [https://modrinth.com/datapack/dungeons-and-taverns](https://modrinth.com/datapack/dungeons-and-taverns)
+
+</details>
+
