@@ -1,4 +1,4 @@
-🌎 **Welcome to the CR-Datapack-Survival wiki! ** 🌎
+# 🌎 Welcome to the CR-Datapack-Survival wiki! 🌎
 
 Here you'll find:
 
