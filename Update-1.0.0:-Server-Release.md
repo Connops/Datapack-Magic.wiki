@@ -101,4 +101,66 @@ _**Level up specific skills to receive buffs, rewards, and new styles of play.**
 
 </details>
 
-## **Vanilla Tweaks**
+##
+
+## **Vanilla Tweaks** 🍦
+
+![https://github.com/Connops/CR-Datapack-Survival/blob/main/heads_1.0.0.png](https://github.com/Connops/CR-Datapack-Survival/blob/main/heads_1.0.0.png) ![https://github.com/Connops/CR-Datapack-Survival/blob/main/wandering_1.0.0.png](https://github.com/Connops/CR-Datapack-Survival/blob/main/wandering_1.0.0.png)
+
+* By killing any mob, you have a chance to get their head. Common mobs are less likely to drop their head.
+
+* Wandering traders will now also sell you miniature versions of blocks along with their usual trades.
+
+![sheep](https://github.com/Connops/CR-Datapack-Survival/blob/main/sheep_1.0.0.png)
+
+* Use these heads in combination with the Armor Stand posing Datapack to create unique sculptures.
+
+##
+
+## **Terralith** ⛰️
+
+* The terrain generation in the Overworld has been massively overhauled with over 95 new biomes!
+
+* Here are some examples of the new biomes you can find:
+
+![yellowstone](https://github.com/Connops/CR-Datapack-Survival/blob/main/yellowstone.png) ![moonlight](https://github.com/Connops/CR-Datapack-Survival/blob/main/moonlight_1.0.0.png)
+![frosted](https://github.com/Connops/CR-Datapack-Survival/blob/main/frosted_1.0.0.png) ![volcanic](https://github.com/Connops/CR-Datapack-Survival/blob/main/volcanic_1.0.0.png)
+
+* Terralith also adds a couple of highly detailed structures like the fortified village.
+
+![village](https://github.com/Connops/CR-Datapack-Survival/blob/main/village_1.0.0.png)
+
+##
+
+## **Incendium** 🔥
+
+* Similarly to the Overworld, the Nether's terrain generation has also been overhauled adding around 8 new biomes.
+
+![withered](https://github.com/Connops/CR-Datapack-Survival/blob/main/withered_1.0.0.png)![quartz](https://github.com/Connops/CR-Datapack-Survival/blob/main/quartz_1.0.0.png)
+
+* However, this Datapack adds multiple endgame dungeons that have tons of valuable loot & custom items.
+
+* But be warned, these structures can contain custom mobs that are extremely dangerous.
+
+![forgotten](https://github.com/Connops/CR-Datapack-Survival/blob/main/forgotten_1.0.0.png)![sanctum](https://github.com/Connops/CR-Datapack-Survival/blob/main/sanctum_1.0.0.png)
+
+* These custom items are violently powerful with over 10 ancient weapons to collect.
+
+* For example, the Blazing Hatchet explodes on contact with a mob and the Ragnarok Bow shoots a barrage of deadly lightning.
+
+![hatchet](https://github.com/Connops/CR-Datapack-Survival/blob/main/hatchet_1.0.0.png) ![ragnarok](https://github.com/Connops/CR-Datapack-Survival/blob/main/ragnarok_1.0.0.png)
+
+##
+
+## **Nullscape** 🌌
+
+* This Datapack aims to overhaul the terrain generation in the end.
+
+* However, it's still in early development and only has a couple of new biomes.
+
+![nullscape](https://github.com/Connops/CR-Datapack-Survival/blob/main/nullscape_1.0.0.png)
+
+* We'll be updating this Datapack when the developers make more content so stay tuned!
+
+##
+
