@@ -100,3 +100,5 @@ _**Level up specific skills to receive buffs, rewards, and new styles of play.**
 -> Download & Wiki: [https://www.planetminecraft.com/data-pack/talentium/](https://www.planetminecraft.com/data-pack/talentium/)
 
 </details>
+
+## **Vanilla Tweaks**
