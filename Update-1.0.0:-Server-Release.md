@@ -164,3 +164,54 @@ _**Level up specific skills to receive buffs, rewards, and new styles of play.**
 
 ##
 
+## **Dungeons & Taverns** 🏚️
+
+* This Datapack focuses on adding heaps of structures, dungeons, and ruins in both the Overworld and Nether.
+
+* Here are some examples:
+
+![temple](https://github.com/Connops/CR-Datapack-Survival/blob/main/temple_1.0.0.png) ![villa](https://github.com/Connops/CR-Datapack-Survival/blob/main/villa_1.0.0.png)
+
+![outstation](https://github.com/Connops/CR-Datapack-Survival/blob/main/outstation_1.0.0.png)
+
+##
+
+## **Combat Additions** ⚔️
+
+* Shakes up the combat by adding multiple weapon types that can be crafted from any material (apart from Netherite).
+
+* Allows players to customize their play style as each weapon has its own benefits and drawbacks.
+
+* However, some weapons can only be found in loot chests.
+
+* For more info on how to craft these new weapons, check the **recipes** tab.
+
+![weapons](https://github.com/Connops/CR-Datapack-Survival/blob/main/weapons_1.0.0.png)
+
+##
+
+## **Talentium** 💪
+
+* Grind experience for skills to receive buffs, rewards, and new styles of play.
+
+* For example, by using swords, you can level up your sword stat and deal more damage with swords.
+
+* Then, you can check your sword stat by running this command: **/trigger swords**
+
+![swords](https://github.com/Connops/CR-Datapack-Survival/blob/main/swords_1.0.0.png)
+
+* You can see each stat by doing /trigger (name of specific stat)
+
+* Once you pass level 25 in a stat, you unlock a special ability, in the case of mining:
+
+![mining](https://github.com/Connops/CR-Datapack-Survival/blob/main/mining_1.0.0.png)
+
+* Talentium also has a magic stat which you can level up by enchanting or using spells.
+
+* Spellbooks are used to create spells and can drop from evokers or be found in stronghold chests.
+
+* Once you have a Spellbook, you can imbue a Chorus Fruit in your offhand to turn it into a spell.
+
+![magic](https://github.com/Connops/CR-Datapack-Survival/blob/main/magic_1.0.0.png)
+
+##
