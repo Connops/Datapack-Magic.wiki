@@ -136,13 +136,13 @@ _**Level up specific skills to receive buffs, rewards, and new styles of play.**
 
 * Similarly to the Overworld, the Nether's terrain generation has also been overhauled adding around 8 new biomes.
 
-![withered](https://github.com/Connops/CR-Datapack-Survival/blob/main/withered_1.0.0.png)![quartz](https://github.com/Connops/CR-Datapack-Survival/blob/main/quartz_1.0.0.png)
+![withered](https://github.com/Connops/CR-Datapack-Survival/blob/main/withered_1.0.0.png) ![quartz](https://github.com/Connops/CR-Datapack-Survival/blob/main/quartz_1.0.0.png)
 
 * However, this Datapack adds multiple endgame dungeons that have tons of valuable loot & custom items.
 
 * But be warned, these structures can contain custom mobs that are extremely dangerous.
 
-![forgotten](https://github.com/Connops/CR-Datapack-Survival/blob/main/forgotten_1.0.0.png)![sanctum](https://github.com/Connops/CR-Datapack-Survival/blob/main/sanctum_1.0.0.png)
+![forgotten](https://github.com/Connops/CR-Datapack-Survival/blob/main/forgotten_1.0.0.png) ![sanctum](https://github.com/Connops/CR-Datapack-Survival/blob/main/sanctum_1.0.0.png)
 
 * These custom items are violently powerful with over 10 ancient weapons to collect.
 
