@@ -126,7 +126,7 @@ _**Level up specific skills to receive buffs, rewards, and new styles of play.**
 ![yellowstone](https://github.com/Connops/CR-Datapack-Survival/blob/main/yellowstone.png) ![moonlight](https://github.com/Connops/CR-Datapack-Survival/blob/main/moonlight_1.0.0.png)
 ![frosted](https://github.com/Connops/CR-Datapack-Survival/blob/main/frosted_1.0.0.png) ![volcanic](https://github.com/Connops/CR-Datapack-Survival/blob/main/volcanic_1.0.0.png)
 
-* Terralith also adds a couple of highly detailed structures like the fortified village.
+* Terralith also adds a couple of highly detailed structures like the Fortified Village.
 
 ![village](https://github.com/Connops/CR-Datapack-Survival/blob/main/village_1.0.0.png)
 
