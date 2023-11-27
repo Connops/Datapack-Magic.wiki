@@ -1,6 +1,4 @@
-# 🛠️ **Custom Recipes:** 🛠️
-
-## **Combat Additions:** ⚔️
+# **Combat Additions:** ⚔️
 
 ![melee](https://github.com/Connops/CR-Datapack-Survival/blob/main/melee.PNG)
 
