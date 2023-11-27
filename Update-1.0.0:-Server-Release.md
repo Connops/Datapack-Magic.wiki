@@ -102,4 +102,4 @@ _**Level up specific skills to receive buffs, rewards, and new styles of play.**
 </details>
 
 ## **Vanilla Tweaks**
-![heads](https://github.com/Connops/CR-Datapack-Survival/blob/main/heads_1.0.0.png)
+![heads](https://github.com/Connops/CR-Datapack-Survival/blob/main/heads_1.0.0.png) ![wandering](https://github.com/Connops/CR-Datapack-Survival/blob/main/wandering_1.0.0.png)
