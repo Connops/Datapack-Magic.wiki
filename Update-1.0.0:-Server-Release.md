@@ -215,3 +215,63 @@ _**Level up specific skills to receive buffs, rewards, and new styles of play.**
 ![magic](https://github.com/Connops/CR-Datapack-Survival/blob/main/magic_1.0.0.png)
 
 ##
+
+## ➕ **Resource Packs Added:**
+
+_(click on the Resource Pack name to see the links)_
+
+<details>
+<summary>
+Vanilla Tweaks 🍦
+</summary>
+<br>
+
+_**A miscellaneous compilation of high quality Resource Packs.**_
+
+-> Website: [https://vanillatweaks.net/](https://vanillatweaks.net/)
+
+-> Includes:
+
+* Warm Glow
+
+* Colorful Enchanting Table Particles
+
+* Unique Dyes
+
+* Wavy Leaves, Water, and Plants
+
+* Circular Log Tops
+
+* Fancy Sunflowers
+
+* Twinkling Stars
+
+* Visual Note Block Pitch
+
+* Lower Fire
+
+</details>
+
+<details>
+<summary>
+Enhanced Audio 🔉
+</summary>
+<br>
+
+_**Changes the vanilla Minecraft sounds to make the world more immersive.**_
+
+-> Download: [https://www.curseforge.com/minecraft/texture-packs/enhanced-audio](https://www.curseforge.com/minecraft/texture-packs/enhanced-audio)
+
+</details>
+
+<details>
+<summary>
+Icons 🔮
+</summary>
+<br>
+
+_**Adds helpful icons to items and text.**_
+
+-> Download: [https://www.curseforge.com/minecraft/texture-packs/icons](https://www.curseforge.com/minecraft/texture-packs/icons)
+
+</details>
