@@ -3,11 +3,11 @@
 
 **Here you'll find:**
 
-🔗 -> links and info about the Datapacks.
+🔗 -> links and info about the Datapacks
 
-📰 -> information about the newest update.
+📰 -> information about the newest update
 
-📖 -> content, update, and event history.
+📖 -> history on previous updates & events
 
 ## 📜 **Datapack List:**
 
