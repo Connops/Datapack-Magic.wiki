@@ -144,7 +144,7 @@ _**Level up specific skills to receive buffs, rewards, and new styles of play.**
 
 ![forgotten](https://github.com/Connops/CR-Datapack-Survival/blob/main/forgotten_1.0.0.png) ![sanctum](https://github.com/Connops/CR-Datapack-Survival/blob/main/sanctum_1.0.0.png)
 
-* These custom items are violently powerful with over 10 ancient weapons to collect.
+* The custom items are rare & powerful with over 10 ancient weapons to collect.
 
 * For example, the Blazing Hatchet explodes on contact with a mob and the Ragnarok Bow shoots a barrage of deadly lightning.
 
