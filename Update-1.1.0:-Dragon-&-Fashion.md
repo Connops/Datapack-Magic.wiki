@@ -156,7 +156,7 @@ _**Serves as the primary Datapack (made by us) to make the server run.**_
 
 * Once the next update comes out, you can no longer unlock those symbols, so make sure to unlock them in time!
 
-## /trigger symbol
+### /trigger symbol
 
 ![symbol_menu](https://github.com/Connops/Datapack-Magic/blob/main/Update_1.1.0/symbol_menu.png)
 
