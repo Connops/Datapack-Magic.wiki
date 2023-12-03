@@ -169,8 +169,6 @@ _**A miscellaneous compilation of high quality Resource Packs.**_
 
 -> Includes:
 
-* Warm Glow
-
 * Colorful Enchanting Table Particles
 
 * Unique Dyes
