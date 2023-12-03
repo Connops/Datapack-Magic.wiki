@@ -182,7 +182,7 @@ _**Serves as the primary Datapack (made by us) to make the server run.**_
 
 ![crafting_tophat](https://github.com/Connops/Datapack-Magic/blob/main/Update_1.1.0/crafting_tophat.png)
 
-* Use a crafting table to make them. You can see the recipes here:
+* Use a crafting table to make them. You can see the recipes here: ![https://github.com/Connops/Datapack-Magic/wiki/Custom-Recipes-%F0%9F%9B%A0%EF%B8%8F](https://github.com/Connops/Datapack-Magic/wiki/Custom-Recipes-%F0%9F%9B%A0%EF%B8%8F)
 
 ## Shapeless Nether Portals 🟣
 
