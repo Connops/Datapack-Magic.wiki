@@ -168,3 +168,46 @@ _**Serves as the primary Datapack (made by us) to make the server run.**_
 
 * Also, everyone who played before 1.1.0's release will get a special Username Symbol for free!
 
+## Shapeless Nether Portals 🟣
+
+![portal](https://github.com/Connops/Datapack-Magic/blob/main/Update_1.1.0/portal.png)
+
+* Build your Nether Portals in any way you see fit! (as long as it's not too large)
+
+## AFK System 🛑
+
+![afk](https://github.com/Connops/Datapack-Magic/blob/main/Update_1.1.0/afk.png)
+
+* If you stay in one place too long, it will say AFK next to your name to let other players know.
+
+* This **does not** stop your playtime from going up, so feel free to AFK to unlock some symbols.
+
+## Universal Dye-ing 🎨
+
+![dyeing](https://github.com/Connops/Datapack-Magic/blob/main/Update_1.1.0/dyeing.png)
+
+* You can now dye previously dyed items to new colors.
+
+## Craftable Bundles 👜
+
+![bundle](https://github.com/Connops/Datapack-Magic/blob/main/bundle_recipe.png)
+
+* You can now craft bundles to make adventuring easier!
+
+## ➖ **Resource Packs Removed:**
+
+<details>
+<summary>
+Vanilla Tweaks 🍦
+</summary>
+<br>
+
+-> Website: [https://vanillatweaks.net/](https://vanillatweaks.net/)
+
+-> Removed:
+
+* Warm Glow
+
+</details>
+
+
