@@ -168,6 +168,22 @@ _**Serves as the primary Datapack (made by us) to make the server run.**_
 
 * Also, everyone who played before 1.1.0's release will get a special Username Symbol for free!
 
+## **Custom Hats** 👒
+
+![custom_hats](https://github.com/Connops/Datapack-Magic/blob/main/Update_1.1.0/tophat.png)
+
+* EdLePug has added a whole bunch of custom hats to the server!
+
+* You can wear them by typing /trigger hat
+
+![hat_chest](https://github.com/Connops/Datapack-Magic/blob/main/Update_1.1.0/hat_chest.png)
+
+* There are currently 6 different hats to collect.
+
+![crafting_tophat](https://github.com/Connops/Datapack-Magic/blob/main/Update_1.1.0/crafting_tophat.png)
+
+* Use a crafting table to make them. You can see the recipes here:
+
 ## Shapeless Nether Portals 🟣
 
 ![portal](https://github.com/Connops/Datapack-Magic/blob/main/Update_1.1.0/portal.png)
