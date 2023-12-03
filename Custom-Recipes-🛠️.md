@@ -1,3 +1,6 @@
+# Bundles: 👜
+![bundle_recipe](https://github.com/Connops/Datapack-Magic/blob/main/bundles.PNG)
+
 # **Combat Additions:** ⚔️
 
 _The Combat Additions recipe graphics came from the forum post and were not created by us._
