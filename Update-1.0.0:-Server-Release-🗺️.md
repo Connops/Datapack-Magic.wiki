@@ -101,6 +101,18 @@ _**Level up specific skills to receive buffs, rewards, and new styles of play.**
 
 </details>
 
+<details>
+<summary>
+Laser's Armor Trims 🔨
+</summary>
+<br>
+
+_**Use banner patterns & sherds along with new material types to make brand new armor trims.**_
+
+-> Download & Wiki: [https://www.planetminecraft.com/data-pack/banner-pattern-armor-trims/](https://www.planetminecraft.com/data-pack/banner-pattern-armor-trims/)
+
+</details>
+
 ##
 
 ## **Vanilla Tweaks** 🍦
@@ -213,6 +225,14 @@ _**Level up specific skills to receive buffs, rewards, and new styles of play.**
 * Once you have a Spellbook, you can imbue a Chorus Fruit in your offhand to turn it into a spell.
 
 ![magic](https://github.com/Connops/CR-Datapack-Survival/blob/main/magic_1.0.0.png)
+
+## **Laser's Armor Trims 🔨**
+
+* You can use banner patterns and pottery sherds to access brand new trims!
+
+* You can also use new materials like magma cream, prismarine, and even nether stars.
+
+![trims](https://github.com/Connops/Datapack-Magic/blob/main/trims.png)
 
 ##
 
