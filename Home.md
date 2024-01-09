@@ -115,6 +115,7 @@ _**Level up specific skills to receive buffs, rewards, and new styles of play.**
 
 </details>
 
+
 <details>
 <summary>
 Dragon Mount Datapack 2.0 🐉
@@ -124,6 +125,18 @@ Dragon Mount Datapack 2.0 🐉
 _**Tame and ride 7 different unique dragons.**_
 
 -> Download & Wiki: [https://modrinth.com/datapack/dragon-mount-datapack](https://modrinth.com/datapack/dragon-mount-datapack)
+
+</details>
+
+<details>
+<summary>
+Laser's Armor Trims 🔨
+</summary>
+<br>
+
+_**Use banner patterns & sherds along with new material types to make brand new armor trims.**_
+
+-> Download & Wiki: [https://www.planetminecraft.com/data-pack/banner-pattern-armor-trims/](https://www.planetminecraft.com/data-pack/banner-pattern-armor-trims/)
 
 </details>
 
