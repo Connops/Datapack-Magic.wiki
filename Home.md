@@ -1,6 +1,8 @@
 ![icon](https://github.com/Connops/CR-Datapack-Survival/blob/main/magic_icon.png)
 ## ♦️♣️♥️♠️ Welcome to the Datapack Magic wiki! ♠️♥️♣️♦️
 
+**Server Version:** Minecraft 1.20.4
+
 **Here you'll find:**
 
 🔗 -> links and info about the Datapacks
