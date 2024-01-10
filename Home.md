@@ -274,18 +274,18 @@ Angel's Weather 🌧️
 
 _**Makes rain look better, sound better, and be less obtrusive.**_
 
--> Download: ![https://www.planetminecraft.com/texture-pack/angel-s-weather/](https://www.planetminecraft.com/texture-pack/angel-s-weather/)
+-> Download: [https://www.planetminecraft.com/texture-pack/angel-s-weather/](https://www.planetminecraft.com/texture-pack/angel-s-weather/)
 
 </details>
 
 <details>
 <summary>
-Sugarcube's Paintings 🖼️
+Sugrcube's Paintings 🖼️
 </summary>
 <br>
 
 _**Changes some of the vanilla paintings.**_
 
--> Download: ![https://www.planetminecraft.com/texture-pack/custom-paintings-by-sugrcube/](https://www.planetminecraft.com/texture-pack/custom-paintings-by-sugrcube/)
+-> Download: [https://www.planetminecraft.com/texture-pack/custom-paintings-by-sugrcube/](https://www.planetminecraft.com/texture-pack/custom-paintings-by-sugrcube/)
 
 </details>
