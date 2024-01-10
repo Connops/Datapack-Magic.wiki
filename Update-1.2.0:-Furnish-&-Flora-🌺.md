@@ -1,4 +1,4 @@
-(cover image)
+![cover](https://github.com/Connops/Datapack-Magic/blob/main/Update_1.2.0/cover.png)
 
 # Update 1.2.0: Furnish & Flora 🌺
 
@@ -48,17 +48,17 @@ Youtube Channel: [https://www.youtube.com/@danoncho](https://www.youtube.com/@da
 
 ## Bubblellaneous 💺
 
-(image: line up)
+![line up](https://github.com/Connops/Datapack-Magic/blob/main/Update_1.2.0/line_up.png)
 
 * Bubblellaneous adds a wacky assortment of furniture to the server.
 
 * All of this content is accessed through a block called the **Bubble Bench**
 
-(image: creating bench)
+![bench](https://github.com/Connops/Datapack-Magic/blob/main/Update_1.2.0/bench.png)
 
 * To create a Bubble Bench, **drop 1 glass bottle** onto a crafting table.
 
-(image: ui)
+![ui](https://github.com/Connops/Datapack-Magic/blob/main/Update_1.2.0/ui.png)
 
 * Once you've placed the block, access its menu by right-clicking.
 
@@ -72,45 +72,45 @@ Youtube Channel: [https://www.youtube.com/@danoncho](https://www.youtube.com/@da
 
 > Miscellaneous
 
-(image: crafting)
+![crafting](https://github.com/Connops/Datapack-Magic/blob/main/Update_1.2.0/crafting.png)
 
 * To craft an item, shift click on the item's slot.
 
 * However, each item requires resources to craft which you can see listed below "crafting recipe".
 
-(image: security)
+![security](https://github.com/Connops/Datapack-Magic/blob/main/Update_1.2.0/security.png)
 
 * The security category contains items like pin code locks, alarms, cameras, and laser scanners.
 
-(image: food)
+![food](https://github.com/Connops/Datapack-Magic/blob/main/Update_1.2.0/food.png)
 
 * The food category contains brand new modernized foods to craft.
 
 ## Gardener's Dream 💐
 
-(image: example)
+![example](https://github.com/Connops/Datapack-Magic/blob/main/Update_1.2.0/example.png)
 
 * Gardener's Dream lets you add new plants to your flower pots!
 
 * Also, these plants can be put **directly on a decorated pot** eliminating the need for a flower pot.
 
-(image: crouch)
+![crouch](https://github.com/Connops/Datapack-Magic/blob/main/Update_1.2.0/crouch.png)
 
 * To add a plant to the flower pot, crouch directly on top of the flower/decorated pot while holding the plant.
 
 * To get the plant back, simply just break the pot.
 
-(image: rotate)
+![stick](https://github.com/Connops/Datapack-Magic/blob/main/Update_1.2.0/stick.png)
 
 * You can rotate the direction of the plant by crouching on the pot while holding a stick.
 
-(image: double tall plant)
+![1_block](https://github.com/Connops/Datapack-Magic/blob/main/Update_1.2.0/1_block.png)
 
 * By holding crouch, looking at the block directly below you, and placing a 2 block tall plant, you can place it as a 1 block tall version of that plant.
 
 ## Sound Sanctum Music Discs 💿
 
-(image: discs)
+![discs](https://github.com/Connops/Datapack-Magic/blob/main/Update_1.2.0/discs.png)
 
 * This datapack adds **8 brand new music discs** from a musician named **Sound Sanctum**.
 
@@ -124,7 +124,7 @@ Youtube Channel: [https://www.youtube.com/@danoncho](https://www.youtube.com/@da
 
 ### Radio 📻
 
-(image: menu)
+![radio_menu](https://github.com/Connops/Datapack-Magic/blob/main/Update_1.2.0/radio_menu.png)
 
 * For the recipe, go look at the Custom Recipe tab.
 
@@ -132,13 +132,13 @@ Youtube Channel: [https://www.youtube.com/@danoncho](https://www.youtube.com/@da
 
 * The radio includes all music discs (even the Sound Sanctum ones) and background music from Minecraft biomes.
 
-(image: settings)
+![radio_settings](https://github.com/Connops/Datapack-Magic/blob/main/Update_1.2.0/radio_settings.png)
 
 * Change the pitch/tempo and the distance at which players can hear your radio in settings.
 
 ### Face Printer 🖨️
 
-(image: f5)
+![face_new](https://github.com/Connops/Datapack-Magic/blob/main/Update_1.2.0/face_new.png)
 
 * For the recipe, go look at the Custom Recipe tab.
 
@@ -146,7 +146,7 @@ Youtube Channel: [https://www.youtube.com/@danoncho](https://www.youtube.com/@da
 
 * The face printer will be consumed after use.
 
-(image: mark)
+![face_copy](https://github.com/Connops/Datapack-Magic/blob/main/Update_1.2.0/face_copy.png)
 
 * If you are wearing a player head, it will copy that head instead.
 
@@ -154,15 +154,15 @@ Youtube Channel: [https://www.youtube.com/@danoncho](https://www.youtube.com/@da
 
 ## /trigger music 🎶
 
-(image: music)
+![trigger](https://github.com/Connops/Datapack-Magic/blob/main/Update_1.2.0/trigger.png)
 
-* This trigger allows you to turn off the radio if a players is being annoying with it.
+* This trigger allows you to turn off the radio if a player is being annoying with it.
 
 * It also lets you skip one song without completely turning off the radio.
 
 ## New Hats 👒
 
-(image: hats)
+![new_hats](https://github.com/Connops/Datapack-Magic/blob/main/Update_1.2.0/new_hats.png)
 
 * 8 New hats have been added to the server!
 
@@ -185,11 +185,11 @@ Vanilla Tweaks 🍦
 
 ### Angel's Weather
 
-(image: rain)
+![rain](https://github.com/Connops/Datapack-Magic/blob/main/Update_1.2.0/rain.png)
 
 ### Sugarcube's Paintings
 
-(image: paintings)
+![paintings](https://github.com/Connops/Datapack-Magic/blob/main/Update_1.2.0/paintings.png)
 
 
 
