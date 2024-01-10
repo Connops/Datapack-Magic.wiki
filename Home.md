@@ -168,6 +168,44 @@ _**Serves as the primary Datapack (made by us) to make the server run.**_
 
 </details>
 
+<details>
+<summary>
+Bubblellaneous 💺
+</summary>
+<br>
+
+_**Contains a plethora of furniture, security, and food mechanics.**_
+
+-> Website/Wiki: [https://www.planetminecraft.com/data-pack/bubblellaneous/](https://www.planetminecraft.com/data-pack/bubblellaneous/)
+
+</details>
+
+<details>
+<summary>
+Gardener's Dream 💐
+</summary>
+<br>
+
+_**Place more plants into flower pots and decorated pots.**_
+
+-> Download & Wiki: [https://modrinth.com/datapack/gardeners-dream](https://modrinth.com/datapack/gardeners-dream)
+
+</details>
+
+<details>
+<summary>
+Sound Sanctum Music Discs 💿
+</summary>
+<br>
+
+_**Adds 8 brand new music discs to the creeper loot table.**_
+
+Download/Wiki: [https://www.planetminecraft.com/data-pack/7-author-s-music-discs/](https://www.planetminecraft.com/data-pack/7-author-s-music-discs/)
+
+Youtube Channel: [https://www.youtube.com/@danoncho](https://www.youtube.com/@danoncho)
+
+</details>
+
 ## 📜 **Resource Pack List:**
 
 _(click on the Resource Pack name to see the links)_
@@ -200,6 +238,8 @@ _**A miscellaneous compilation of high quality Resource Packs.**_
 
 * Lower Fire
 
+* Unobtrusive Snow
+
 </details>
 
 <details>
@@ -223,5 +263,29 @@ Icons 🔮
 _**Adds helpful icons to items and text.**_
 
 -> Download: [https://www.curseforge.com/minecraft/texture-packs/icons](https://www.curseforge.com/minecraft/texture-packs/icons)
+
+</details>
+
+<details>
+<summary>
+Angel's Weather 🌧️
+</summary>
+<br>
+
+_**Makes rain look better, sound better, and be less obtrusive.**_
+
+-> Download: ![https://www.planetminecraft.com/texture-pack/angel-s-weather/](https://www.planetminecraft.com/texture-pack/angel-s-weather/)
+
+</details>
+
+<details>
+<summary>
+Sugarcube's Paintings 🖼️
+</summary>
+<br>
+
+_**Changes some of the vanilla paintings.**_
+
+-> Download: ![https://www.planetminecraft.com/texture-pack/custom-paintings-by-sugrcube/](https://www.planetminecraft.com/texture-pack/custom-paintings-by-sugrcube/)
 
 </details>
