@@ -2,7 +2,7 @@
 
 # Update 1.2.0: Furnish & Flora 🌺
 
-## 🌎 [The server has updated to 1.20.4!!!] 🌎
+### 🌎 [The server has updated to 1.20.4!!!] 🌎
 
 ## ➕ **Datapacks Added:**
 
