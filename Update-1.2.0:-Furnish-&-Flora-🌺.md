@@ -120,15 +120,48 @@ Youtube Channel: [https://www.youtube.com/@danoncho](https://www.youtube.com/@da
 
 ## 2 New Items 📻 🖨️
 
-# Radio 📻
+### Radio 📻
 
-(image: chest)
+(image: menu)
 
-* For the recipes
+* For the recipe, go look at the Custom Recipe tab.
 
-* By right clicking the radio, it pulls up a menu.
+* Right-click the radio to pull up the menu. While holding the radio, click the genre of music you'd like to listen to.
 
-* While holding the radio, you can navigate to different categories and start songs without the need for a jukebox.
+* The radio includes all music discs (even the Sound Sanctum ones) and background music from Minecraft biomes.
 
-* 
+(image: settings)
 
+* Change the pitch/tempo and the distance at which players can hear your radio in settings.
+
+### Face Printer 🖨️
+
+(image: f5)
+
+* For the recipe, go look at the Custom Recipe tab.
+
+* By right-clicking the face printer, it will print your Minecraft skin's head onto a new player head.
+
+* The face printer will be consumed after use.
+
+(image: mark)
+
+* If you are wearing a player head, it will copy that head instead.
+
+* Therefore, you can easily copy player heads you collect on the server.
+
+## /trigger music 🎶
+
+(image: music)
+
+* This trigger allows you to turn off the radio if a players is being annoying with it.
+
+* It also lets you skip one song without completely turning off the radio.
+
+## New Hats 👒
+
+(image: hats)
+
+* 8 New hats have been added to the server!
+
+* Go see their recipes in the Custom Recipes tab.
