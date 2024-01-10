@@ -7,6 +7,8 @@
 
 # Face Printer: 🖨️
 
+_You can use any type of wooden slab in this recipe._
+
 ![recipe_face](https://github.com/Connops/Datapack-Magic/blob/main/recipe_face.PNG)
 
 # **Combat Additions:** ⚔️
