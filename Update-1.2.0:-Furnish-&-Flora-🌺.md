@@ -166,4 +166,28 @@ Youtube Channel: [https://www.youtube.com/@danoncho](https://www.youtube.com/@da
 
 * Go see their recipes in the Custom Recipes tab.
 
+## ➕ **Resource Packs Added:**
+<details>
+<summary>
+Vanilla Tweaks 🍦
+</summary>
+<br>
+
+-> Website: [https://vanillatweaks.net/](https://vanillatweaks.net/)
+
+-> Added:
+
+* Unobtrusive Snow
+
+</details>
+
+### Angel's Weather
+
+(image: rain)
+
+### Sugarcube's Paintings
+
+(image: paintings)
+
+
 
