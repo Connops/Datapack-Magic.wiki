@@ -5,6 +5,10 @@
 
 ![recipe_radio](https://github.com/Connops/Datapack-Magic/blob/main/recipe_radio.PNG)
 
+# Face Printer: 🖨️
+
+![recipe_face](https://github.com/Connops/Datapack-Magic/blob/main/recipe_face.PNG)
+
 # **Combat Additions:** ⚔️
 
 _The Combat Additions recipe graphics came from the forum post and were not created by us._
@@ -40,3 +44,35 @@ _The Combat Additions recipe graphics came from the forum post and were not crea
 ### Mushroom Hat
 
 ![mushroom_recipe](https://github.com/Connops/Datapack-Magic/blob/main/Update_1.1.0/mushroom_recipe.png)
+
+### Goblin Ears
+
+![recipe_goblin](https://github.com/Connops/Datapack-Magic/blob/main/recipe_goblin.PNG)
+
+### Vampire Ears
+
+![recipe_vampire](https://github.com/Connops/Datapack-Magic/blob/main/recipe_vampire.PNG)
+
+### Emo Hair
+
+![recipe_emo](https://github.com/Connops/Datapack-Magic/blob/main/recipe_emo.PNG)
+
+### Red Scarf
+
+![recipe_red_scarf](https://github.com/Connops/Datapack-Magic/blob/main/recipe_red_scarf.PNG)
+
+### Blue Scarf
+
+![recipe_blue_scarf](https://github.com/Connops/Datapack-Magic/blob/main/recipe_blue_scarf.PNG)
+
+### Green Scarf
+
+![recipe_green_scarf](https://github.com/Connops/Datapack-Magic/blob/main/recipe_green_scarf.PNG)
+
+### Yellow Scarf
+
+![recipe_yellow_scarf](https://github.com/Connops/Datapack-Magic/blob/main/recipe_yellow_scarf.PNG)
+
+### Brown Scarf
+
+![recipe_brown_scarf](https://github.com/Connops/Datapack-Magic/blob/main/recipe_brown_scarf.PNG)
