@@ -1,6 +1,10 @@
 # Bundles: 👜
 ![bundle_recipe](https://github.com/Connops/Datapack-Magic/blob/main/bundles.PNG)
 
+# Radio: 📻
+
+![recipe_radio](https://github.com/Connops/Datapack-Magic/blob/main/recipe_radio.PNG)
+
 # **Combat Additions:** ⚔️
 
 _The Combat Additions recipe graphics came from the forum post and were not created by us._
