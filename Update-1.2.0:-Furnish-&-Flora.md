@@ -187,7 +187,7 @@ Vanilla Tweaks 🍦
 
 ![rain](https://github.com/Connops/Datapack-Magic/blob/main/Update_1.2.0/rain.png)
 
-### Sugarcube's Paintings
+### Sugrcube's Paintings
 
 ![paintings](https://github.com/Connops/Datapack-Magic/blob/main/Update_1.2.0/paintings.png)
 
